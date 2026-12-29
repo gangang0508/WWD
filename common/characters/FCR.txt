@@ -1,0 +1,35 @@
+characters = {
+    FCR_George_Keras_char = {
+        name = FCR_George_Keras_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/FCR/Portrait_Tripartite_George_Keras.dds"
+            }
+        }
+        country_leader = {
+            desc = FCR_George_Keras_char_desc
+            traits = {
+                #
+            }
+            ideology = conservatism
+            expire = "1.1.1.1"
+        }
+    }
+
+    FCR_Scannell_Trikeras_char = {
+        name = FCR_Scannell_Trikeras_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = FCR_Scannell_Trikeras_char_desc
+            traits = {
+                #
+            }
+            ideology = rexism
+            expire = "1.1.1.1"
+        }
+    }
+}

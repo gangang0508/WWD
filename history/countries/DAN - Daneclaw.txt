@@ -1,4 +1,4 @@
-﻿capital = 381
+capital = 381
 
 set_convoys = 60
 
@@ -31,13 +31,4 @@ set_technology = {
 	fuel_refining = 1
 }
 
-create_country_leader = {
-	name = "Dan Marc"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = DAN_Dan_Marc_char

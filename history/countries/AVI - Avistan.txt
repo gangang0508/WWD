@@ -1,4 +1,4 @@
-﻿capital = 498
+capital = 498
 
 set_convoys = 60
 
@@ -30,13 +30,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Dromay II"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = AVI_Dromay_II_char

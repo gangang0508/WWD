@@ -1,0 +1,18 @@
+characters = {
+    UNA_Tolentino_Unay_char = {
+        name = UNA_Tolentino_Unay_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = UNA_Tolentino_Unay_char_desc
+            traits = {
+                #
+            }
+            ideology = liberalism
+            expire = "1.1.1.1"
+        }
+    }
+}

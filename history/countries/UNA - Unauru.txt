@@ -1,4 +1,4 @@
-﻿capital = 603
+capital = 603
 set_stability = .55
 set_war_support = .35
 set_research_slots = 1
@@ -21,13 +21,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Tolentino Unay"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = UNA_Tolentino_Unay_char

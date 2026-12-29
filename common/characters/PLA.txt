@@ -1,0 +1,18 @@
+characters = {
+    PLA_Henreks_Helsing_char = {
+        name = PLA_Henreks_Helsing_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = PLA_Henreks_Helsing_char_desc
+            traits = {
+                #
+            }
+            ideology = conservatism
+            expire = "1.1.1.1"
+        }
+    }
+}

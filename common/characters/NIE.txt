@@ -1,0 +1,18 @@
+characters = {
+    NIE_Simon_Nijgala_char = {
+        name = NIE_Simon_Nijgala_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = NIE_Simon_Nijgala_char_desc
+            traits = {
+                #
+            }
+            ideology = liberalism
+            expire = "1.1.1.1"
+        }
+    }
+}

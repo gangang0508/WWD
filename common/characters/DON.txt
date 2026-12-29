@@ -1,0 +1,18 @@
+characters = {
+    DON_Khvlik_i_Don_char = {
+        name = DON_Khvlik_i_Don_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/DON/Portrait_Don_Khvliki_Don.dds"
+            }
+        }
+        country_leader = {
+            desc = DON_Khvlik_i_Don_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

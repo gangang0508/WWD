@@ -1,4 +1,4 @@
-﻿capital = 413
+capital = 413
 
 set_convoys = 16
 
@@ -31,23 +31,5 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Khan Tsenkher"
-	desc = "POLITICS_KING_ZOG_DESC"
-	picture = "Portrait_Dorongovi_Khan_Tsenkher.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
-create_country_leader = {
-	name = "Temi Dorongova"
-	desc = "POLITICS_KING_ZOG_DESC"
-	picture = ""
-	expire = "1965.1.1"
-	ideology = rexism
-	traits = {
-		#
-	}
-}
+recruit_character = DOR_Khan_Tsenkher_char
+recruit_character = DOR_Temi_Dorongova_char

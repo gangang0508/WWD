@@ -1,0 +1,18 @@
+characters = {
+    LAQ_Barott_Contrera_char = {
+        name = LAQ_Barott_Contrera_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = LAQ_Barott_Contrera_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

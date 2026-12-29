@@ -1,4 +1,4 @@
-﻿capital = 220
+capital = 220
 
 set_convoys = 64
 
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Saurashari Cosman"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = IND_Saurashari_Cosman_char

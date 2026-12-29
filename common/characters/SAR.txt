@@ -1,0 +1,18 @@
+characters = {
+    SAR_Sergei_Kursaurnov_char = {
+        name = SAR_Sergei_Kursaurnov_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/SAR/Portrait_Saurviet_Sergei_Karsaurnov.dds"
+            }
+        }
+        country_leader = {
+            desc = SAR_Sergei_Kursaurnov_char_desc
+            traits = {
+                #
+            }
+            ideology = stalinism
+            expire = "1.1.1.1"
+        }
+    }
+}

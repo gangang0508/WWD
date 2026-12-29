@@ -1,0 +1,18 @@
+characters = {
+    SIN_Zhong_Long_char = {
+        name = SIN_Zhong_Long_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/GND/Portrait_Sinosauria_Zhong_Long.dds"
+            }
+        }
+        country_leader = {
+            desc = SIN_Zhong_Long_char_desc
+            traits = {
+                #
+            }
+            ideology = despotism
+            expire = "1.1.1.1"
+        }
+    }
+}

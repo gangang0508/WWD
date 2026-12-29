@@ -1,4 +1,4 @@
-﻿capital = 517
+capital = 517
 
 set_convoys = 36
 
@@ -20,13 +20,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Sahal Sahra"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = stalinism
-	traits = {
-		#
-	}
-}
+recruit_character = SPI_Sahal_Sahra_char

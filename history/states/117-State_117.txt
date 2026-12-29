@@ -11,7 +11,7 @@ state={
 		victory_points = { 3620 1 }
 	}
 	provinces={
-		464 3620 7226 7252 7256 7258 7271 17081 
+		464 3620 7226 7252 7256 7258 7271 
 	}
 	manpower=256460
 	state_category = pastoral

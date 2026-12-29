@@ -1,4 +1,4 @@
-﻿capital = 55
+capital = 55
 
 set_convoys = 80
 add_ideas = {
@@ -50,23 +50,5 @@ set_technology = {
 	fuel_refining = 1
 }
 
-create_country_leader = {
-	name = "George Keras"
-	desc = ""
-	picture = "Portrait_Tripartite_George_Keras.dds"
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
-create_country_leader = {
-	name = "Scannell Trikeras"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = rexism
-	traits = {
-		#
-	}
-}
+recruit_character = FCR_George_Keras_char
+recruit_character = FCR_Scannell_Trikeras_char

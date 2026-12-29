@@ -1,0 +1,18 @@
+characters = {
+    ABL_Hussein_Bel_Ali_char = {
+        name = ABL_Hussein_Bel_Ali_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = ABL_Hussein_Bel_Ali_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

@@ -1,4 +1,4 @@
-﻿capital = 375
+capital = 375
 
 set_convoys = 15
 
@@ -25,13 +25,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Nalan Xiaode"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = XIA_Nalan_Xiaode_char

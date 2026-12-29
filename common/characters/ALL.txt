@@ -1,0 +1,18 @@
+characters = {
+    ALL_Earl_Carnier_char = {
+        name = ALL_Earl_Carnier_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = ALL_Earl_Carnier_char_desc
+            traits = {
+                #
+            }
+            ideology = marxism
+            expire = "1.1.1.1"
+        }
+    }
+}

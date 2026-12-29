@@ -1,0 +1,18 @@
+characters = {
+    ANT_Ant_Von_Plottier_char = {
+        name = ANT_Ant_Von_Plottier_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = ANT_Ant_Von_Plottier_char_desc
+            traits = {
+                #
+            }
+            ideology = conservatism
+            expire = "1.1.1.1"
+        }
+    }
+}

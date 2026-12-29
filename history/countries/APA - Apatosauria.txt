@@ -1,4 +1,4 @@
-﻿capital = 495
+capital = 495
 
 set_convoys = 120
 
@@ -43,13 +43,4 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = yes
 }
-create_country_leader = {
-	name = "Pat Sarus"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = APA_Pat_Sarus_char

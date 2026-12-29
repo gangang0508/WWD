@@ -1,0 +1,18 @@
+characters = {
+    MAM_Ma_Men_Xi_char = {
+        name = MAM_Ma_Men_Xi_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = MAM_Ma_Men_Xi_char_desc
+            traits = {
+                #
+            }
+            ideology = rexism
+            expire = "1.1.1.1"
+        }
+    }
+}

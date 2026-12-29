@@ -1,4 +1,4 @@
-﻿capital = 724
+capital = 724
 
 oob = "SUQ"
 
@@ -26,13 +26,4 @@ set_politics = {
 }
 
 
-create_country_leader = {
-	name = "Muhammad Adaffa"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = SUQ_Muhammad_Adaffa_char

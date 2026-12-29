@@ -1,0 +1,18 @@
+characters = {
+    CDR_Mal_Malatia_char = {
+        name = CDR_Mal_Malatia_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/CDR/Portrait_CDR_Mal_Malatia.dds"
+            }
+        }
+        country_leader = {
+            desc = CDR_Mal_Malatia_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

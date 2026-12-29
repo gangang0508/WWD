@@ -1,4 +1,4 @@
-﻿capital = 699
+capital = 699
 
 oob = "JOB"
 
@@ -27,13 +27,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Tiguiden Abaka"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = JOB_Tiguiden_Abaka_char

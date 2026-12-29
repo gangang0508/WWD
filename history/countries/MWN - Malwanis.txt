@@ -1,4 +1,4 @@
-﻿capital = 729
+capital = 729
 
 set_popularities={
 		communism = 9
@@ -26,13 +26,4 @@ set_politics = {
 }
 
 
-create_country_leader = {
-	name = "Abdul Malwan"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = MWN_Abdul_Malwan_char

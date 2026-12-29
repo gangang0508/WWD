@@ -1,4 +1,4 @@
-﻿capital = 711
+capital = 711
 
 oob = "AEG"
 
@@ -24,13 +24,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Altuwrunia"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = AEG_Altuwrunia_char

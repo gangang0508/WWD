@@ -1,4 +1,4 @@
-﻿capital = 372
+capital = 372
 
 oob = "AKH"
 
@@ -25,13 +25,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Sali al-Hajar"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = AKH_Sali_al_Hajar_char

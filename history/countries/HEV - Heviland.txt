@@ -1,4 +1,4 @@
-﻿capital = 345
+capital = 345
 
 set_convoys = 50
 
@@ -33,13 +33,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Herra I"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = HEV_Herra_I_char

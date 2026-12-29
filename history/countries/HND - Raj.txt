@@ -1,4 +1,4 @@
-﻿capital = 617
+capital = 617
 
 set_convoys = 24
 
@@ -30,13 +30,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Lord Surrey"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = HND_Lord_Surrey_char

@@ -1,4 +1,4 @@
-﻿capital = 294
+capital = 294
 
 set_convoys = 20
 
@@ -47,13 +47,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Kamira Titana"
-	desc = ""
-	picture = "Portrait_Kileschatka_Kamira_Titana.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = KIL_Kamira_Titana_char

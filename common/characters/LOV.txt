@@ -1,0 +1,18 @@
+characters = {
+    LOV_Winston_Loven_char = {
+        name = LOV_Winston_Loven_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = LOV_Winston_Loven_char_desc
+            traits = {
+                #
+            }
+            ideology = conservatism
+            expire = "1.1.1.1"
+        }
+    }
+}

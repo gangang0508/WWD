@@ -1,4 +1,4 @@
-﻿capital = 106
+capital = 106
 
 set_convoys = 40
 
@@ -29,13 +29,4 @@ set_technology = {
 	fuel_silos = 1
 	fuel_refining = 1
 }
-create_country_leader = {
-	name = "Tyl Sinhal"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = TYL_Tyl_Sinhal_char

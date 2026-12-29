@@ -1,4 +1,4 @@
-﻿capital = 700
+capital = 700
 
 oob = "CRI"
 
@@ -28,13 +28,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Cristatui Alquzufa"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = CRI_Cristatui_Alquzufa_char

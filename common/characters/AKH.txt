@@ -1,0 +1,18 @@
+characters = {
+    AKH_Sali_al_Hajar_char = {
+        name = AKH_Sali_al_Hajar_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = AKH_Sali_al_Hajar_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

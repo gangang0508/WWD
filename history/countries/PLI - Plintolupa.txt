@@ -1,4 +1,4 @@
-﻿capital = 340
+capital = 340
 
 set_convoys = 16
 set_stability = .4
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Huella Querulpa"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = PLI_Huella_Querulpa_char

@@ -1,4 +1,4 @@
-﻿capital = 428
+capital = 428
 
 set_convoys = 75
 
@@ -30,13 +30,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Imperial Council"
-	desc = ""
-	picture = "Portrait_Sinosauria_Imperial_Council.dds"
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = GND_Imperial_Council_char

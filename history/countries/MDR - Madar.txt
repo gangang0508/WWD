@@ -1,4 +1,4 @@
-﻿capital = 573
+capital = 573
 
 oob = "MDR"
 
@@ -26,13 +26,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Azim al-Bahr"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = MDR_Azim_al_Bahr_char

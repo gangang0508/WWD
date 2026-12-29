@@ -1,4 +1,4 @@
-﻿### Madar OOB ###
+### Madar OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

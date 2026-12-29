@@ -1,4 +1,4 @@
-﻿capital = 406
+capital = 406
 
 set_convoys = 32
 
@@ -40,13 +40,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Rozhdest Sauros"
-	desc = ""
-	picture = "Portrait_Aralistan_Rozhdest_Sauros.dds"
-	expire = "1965.1.1"
-	ideology = rexism
-	traits = {
-		#
-	}
-}
+recruit_character = ARA_Rozhdest_Sauros_char

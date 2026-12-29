@@ -1,4 +1,4 @@
-﻿capital = 593
+capital = 593
 set_stability = .5
 set_war_support = .8
 
@@ -21,13 +21,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Sauka I"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = VUL_Sauka_I_char

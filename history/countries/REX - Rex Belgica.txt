@@ -1,4 +1,4 @@
-﻿capital = 85
+capital = 85
 
 oob = "REX"
 
@@ -41,13 +41,4 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = no
 }
-create_country_leader = {
-	name = "Charles Libbrex"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = rexism
-	traits = {
-		#
-	}
-}
+recruit_character = REX_Charles_Libbrex_char

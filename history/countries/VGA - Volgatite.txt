@@ -1,4 +1,4 @@
-﻿capital = 371
+capital = 371
 
 set_convoys = 35
 
@@ -47,13 +47,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Vladimir Titanov"
-	desc = ""
-	picture = "Portrait_Volgatite_Vladimir_Titanov.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = VGA_Vladimir_Titanov_char

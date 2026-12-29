@@ -1,4 +1,4 @@
-﻿capital = 712
+capital = 712
 
 oob = "TIA"
 
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Rajul Almuhit"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = TIA_Rajul_Almuhit_char

@@ -1,4 +1,4 @@
-﻿capital = 162
+capital = 162
 
 set_convoys = 30
 set_stability = .3
@@ -21,13 +21,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Barott Contrera"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = LAQ_Barott_Contrera_char

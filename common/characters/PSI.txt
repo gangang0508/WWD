@@ -1,0 +1,18 @@
+characters = {
+    PSI_R_ong_R_ung_char = {
+        name = PSI_R_ong_R_ung_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = PSI_R_ong_R_ung_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

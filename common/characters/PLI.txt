@@ -1,0 +1,18 @@
+characters = {
+    PLI_Huella_Querulpa_char = {
+        name = PLI_Huella_Querulpa_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = PLI_Huella_Querulpa_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

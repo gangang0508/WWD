@@ -1,0 +1,18 @@
+characters = {
+    DIL_Saurav_Don_char = {
+        name = DIL_Saurav_Don_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = DIL_Saurav_Don_char_desc
+            traits = {
+                #
+            }
+            ideology = liberalism
+            expire = "1.1.1.1"
+        }
+    }
+}

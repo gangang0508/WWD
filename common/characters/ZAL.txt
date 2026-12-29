@@ -1,0 +1,18 @@
+characters = {
+    ZAL_King_Zal_char = {
+        name = ZAL_King_Zal_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = ZAL_King_Zal_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

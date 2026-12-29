@@ -1,4 +1,4 @@
-﻿capital = 52
+capital = 52
 
 set_convoys = 265
 
@@ -53,13 +53,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Bart Ryanoniks"
-	desc = ""
-	picture = "Portrait_Bartannia_Bart_Ryanoniks.dds"
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = BAR_Bart_Ryanoniks_char

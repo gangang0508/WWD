@@ -1,0 +1,18 @@
+characters = {
+    ROA_Krol_Wawelski_char = {
+        name = ROA_Krol_Wawelski_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ROA/Portrait_Roarsaw_Krol_Wawelski.dds"
+            }
+        }
+        country_leader = {
+            desc = ROA_Krol_Wawelski_char_desc
+            traits = {
+                #
+            }
+            ideology = despotism
+            expire = "1.1.1.1"
+        }
+    }
+}

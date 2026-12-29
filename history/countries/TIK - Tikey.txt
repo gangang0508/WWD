@@ -1,4 +1,4 @@
-﻿capital = 465
+capital = 465
 
 add_ideas = {
 	# carnivorous
@@ -29,13 +29,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Titik I"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = TIK_Titik_I_char

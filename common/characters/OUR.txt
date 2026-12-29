@@ -1,0 +1,18 @@
+characters = {
+    OUR_King_Jeji_I_char = {
+        name = OUR_King_Jeji_I_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = OUR_King_Jeji_I_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

@@ -1,4 +1,4 @@
-﻿capital = 377
+capital = 377
 
 set_convoys = 85
 
@@ -48,13 +48,4 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = yes
 }
-create_country_leader = {
-	name = "Josef Riabinina"
-	desc = ""
-	picture = "Portrait_Riabinina_Josef_Riabinin.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = RIA_Josef_Riabinina_char

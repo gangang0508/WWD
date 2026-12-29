@@ -1,0 +1,18 @@
+characters = {
+    OLO_Godefroiye_Olortita_char = {
+        name = OLO_Godefroiye_Olortita_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/OLO/Portrait_Olorotita_Pascolo_Olorotita.dds"
+            }
+        }
+        country_leader = {
+            desc = OLO_Godefroiye_Olortita_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

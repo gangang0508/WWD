@@ -1,4 +1,4 @@
-﻿### Suqah OOB ###
+### Suqah OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

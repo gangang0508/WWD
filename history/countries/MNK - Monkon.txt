@@ -1,4 +1,4 @@
-﻿capital = 503
+capital = 503
 
 set_convoys = 45
 
@@ -22,13 +22,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Markam Monko"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = falangism
-	traits = {
-		#
-	}
-}
+recruit_character = MNK_Markam_Monko_char

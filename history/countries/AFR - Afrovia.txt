@@ -1,4 +1,4 @@
-﻿capital = 698
+capital = 698
 
 oob = "AFR"
 
@@ -26,13 +26,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Siad Abaka"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = AFR_Siad_Abaka_char

@@ -1,0 +1,18 @@
+characters = {
+    MNK_Markam_Monko_char = {
+        name = MNK_Markam_Monko_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = MNK_Markam_Monko_char_desc
+            traits = {
+                #
+            }
+            ideology = falangism
+            expire = "1.1.1.1"
+        }
+    }
+}

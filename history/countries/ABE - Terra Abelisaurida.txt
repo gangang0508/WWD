@@ -1,4 +1,4 @@
-﻿capital = 283
+capital = 283
 
 set_popularities={
 		democratic = 2
@@ -36,13 +36,4 @@ add_to_faction = VUL
 add_to_faction = NIE
 add_to_faction = ABL
 
-create_country_leader = {
-	name = "Cuoro Grosso"
-	desc = ""
-	picture = "Portrait_Abelisaurida_Cuoro_Grosso.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = ABE_Cuoro_Grosso_char

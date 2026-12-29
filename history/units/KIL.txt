@@ -1,4 +1,4 @@
-﻿### Kileschatka OOB ###
+### Kileschatka OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

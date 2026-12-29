@@ -1,4 +1,4 @@
-﻿### Sarviet OOB ###
+### Sarviet OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

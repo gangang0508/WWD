@@ -1,4 +1,4 @@
-﻿capital = 459
+capital = 459
 
 add_ideas = {
 	# carnivorous
@@ -35,13 +35,4 @@ set_politics = {
 }
 
 
-create_country_leader = {
-	name = "Earl Carnier"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = marxism
-	traits = {
-		#
-	}
-}
+recruit_character = ALL_Earl_Carnier_char

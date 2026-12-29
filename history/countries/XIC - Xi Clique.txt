@@ -1,4 +1,4 @@
-﻿capital = 428
+capital = 428
 
 set_convoys = 75
 
@@ -29,12 +29,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Fu Xi"
-	picture = "Portrait_Sinosauria_Jiu_Zhu.dds"
-	expire = "1965.1.1"
-	ideology = rexism
-	traits = {
-		nationalist_symbol
-	}
-}
+recruit_character = XIC_Fu_Xi_char

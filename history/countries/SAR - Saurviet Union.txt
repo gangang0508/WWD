@@ -1,4 +1,4 @@
-﻿capital = 291
+capital = 291
 
 set_convoys = 140
 
@@ -81,13 +81,4 @@ set_politics = {
 
 create_faction = Carnitern
 
-create_country_leader = {
-	name = "Sergei Kursaurnov"
-	desc = "POLITICS_SERGEI_KURSAURNOV_DESC"
-	picture = "Portrait_Saurviet_Sergei_Karsaurnov.dds"
-	expire = "1965.1.1"
-	ideology = stalinism
-	traits = {
-		#
-	}
-}
+recruit_character = SAR_Sergei_Kursaurnov_char

@@ -1,4 +1,4 @@
-﻿capital = 315
+capital = 315
 
 set_convoys = 16
 
@@ -62,13 +62,4 @@ add_to_faction = VGA
 add_to_faction = RIA
 add_to_faction = DON
 	
-create_country_leader = {
-	name = "Saur Alias IV"
-	desc = "POLITICS_SAUR_ALIAS_DESC"
-	picture = "Portrait_Siberya_Saur_Alias_IV.dds"
-	expire = "1965.1.1"
-	ideology = despotism
-	traits = {
-		#
-	}
-}
+recruit_character = SIB_Saur_Alias_IV_char

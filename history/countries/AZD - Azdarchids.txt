@@ -1,4 +1,4 @@
-﻿capital = 728
+capital = 728
 
 set_popularities={
 		democratic = 1
@@ -28,13 +28,4 @@ set_politics = {
 }
 
 
-create_country_leader = {
-	name = "Hakam Azhdar"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = AZD_Hakam_Azhdar_char

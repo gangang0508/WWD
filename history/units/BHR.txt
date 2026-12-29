@@ -1,4 +1,4 @@
-﻿### Baharia OOB ###
+### Baharia OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

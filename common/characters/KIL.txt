@@ -1,0 +1,18 @@
+characters = {
+    KIL_Kamira_Titana_char = {
+        name = KIL_Kamira_Titana_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/KIL/Portrait_Kileschatka_Kamira_Titana.dds"
+            }
+        }
+        country_leader = {
+            desc = KIL_Kamira_Titana_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

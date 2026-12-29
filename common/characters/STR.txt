@@ -1,0 +1,18 @@
+characters = {
+    STR_Ankyle_de_Armor_char = {
+        name = STR_Ankyle_de_Armor_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = STR_Ankyle_de_Armor_char_desc
+            traits = {
+                #
+            }
+            ideology = liberalism
+            expire = "1.1.1.1"
+        }
+    }
+}

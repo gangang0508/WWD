@@ -1,0 +1,18 @@
+characters = {
+    DAN_Dan_Marc_char = {
+        name = DAN_Dan_Marc_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = DAN_Dan_Marc_char_desc
+            traits = {
+                #
+            }
+            ideology = conservatism
+            expire = "1.1.1.1"
+        }
+    }
+}

@@ -1,4 +1,4 @@
-﻿capital = 428
+capital = 428
 
 set_convoys = 75
 
@@ -32,44 +32,5 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = no
 }
-create_country_leader = {
-	name = "Zhong Long"
-	desc = ""
-	picture = "Portrait_Sinosauria_Zhong_Long.dds"
-	expire = "1965.1.1"
-	ideology = despotism
-	traits = {
-		#
-	}
-}
-#create_country_leader = {
-#	name = "Di Long"
-#	desc = ""
-#	picture = "Portrait_Sinosauria_Di_Long.dds"
-#	expire = "1965.1.1"
-#	ideology = despotism
-#	traits = {
-#		#
-#	}
-#}
-#create_country_leader = {
-#	name = "Imperial Council"
-#	desc = ""
-#	picture = "Portrait_Sinosauria_Zhong_Long.dds"
-#	expire = "1965.1.1"
-#	ideology = despotism
-#	traits = {
-#		#
-#	}
-#}
-create_field_marshal = {
-	name = "Fu Xi"
-	picture = "Portrait_Sinosauria_Jiu_Zhu.dds"
-	traits = { offensive_doctrine politically_connected }
-	id = 1
-	skill = 8
-	attack_skill = 5
-	defense_skill = 7
-	planning_skill = 5
-	logistics_skill = 3
-}
+recruit_character = SIN_Zhong_Long_char
+

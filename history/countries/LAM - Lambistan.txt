@@ -1,4 +1,4 @@
-﻿capital = 83
+capital = 83
 
 set_convoys = 24
 
@@ -31,13 +31,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Bukha Kazakhlamba"
-	desc = ""
-	picture = "Portrait_Lambistan_Bukha_Kazakhlamba.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = LAM_Bukha_Kazakhlamba_char

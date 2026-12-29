@@ -1,4 +1,4 @@
-﻿capital = 153
+capital = 153
 
 set_convoys = 80
 
@@ -29,13 +29,4 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = no
 }
-create_country_leader = {
-	name = "Chaiyou Huang"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = marxism
-	traits = {
-		#
-	}
-}
+recruit_character = PIN_Chaiyou_Huang_char

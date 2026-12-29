@@ -1,4 +1,4 @@
-﻿capital = 696
+capital = 696
 
 oob = "ELR"
 
@@ -26,13 +26,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Hzos Alquzufa"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = ELR_Hzos_Alquzufa_char

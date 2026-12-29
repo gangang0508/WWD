@@ -1,0 +1,18 @@
+characters = {
+    PIN_Chaiyou_Huang_char = {
+        name = PIN_Chaiyou_Huang_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = PIN_Chaiyou_Huang_char_desc
+            traits = {
+                #
+            }
+            ideology = marxism
+            expire = "1.1.1.1"
+        }
+    }
+}

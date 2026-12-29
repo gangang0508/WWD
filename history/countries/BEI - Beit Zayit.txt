@@ -1,4 +1,4 @@
-﻿capital = 726
+capital = 726
 set_popularities={
 		democratic = 94
 		communism = 2
@@ -22,13 +22,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Sarit Arava"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = BEI_Sarit_Arava_char

@@ -1,4 +1,4 @@
-﻿capital = 590
+capital = 590
 
 set_convoys = 65
 set_stability = 0.8
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Ant Von Plottier"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = ANT_Ant_Von_Plottier_char

@@ -1,4 +1,4 @@
-﻿### STR Belgica OOB ###
+### STR Belgica OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

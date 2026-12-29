@@ -1,0 +1,18 @@
+characters = {
+    ARA_Rozhdest_Sauros_char = {
+        name = ARA_Rozhdest_Sauros_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ARA/Portrait_Aralistan_Rozhdest_Sauros.dds"
+            }
+        }
+        country_leader = {
+            desc = ARA_Rozhdest_Sauros_char_desc
+            traits = {
+                #
+            }
+            ideology = rexism
+            expire = "1.1.1.1"
+        }
+    }
+}

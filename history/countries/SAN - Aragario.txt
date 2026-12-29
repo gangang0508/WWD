@@ -1,4 +1,4 @@
-﻿capital = 295
+capital = 295
 
 set_convoys = 90
 
@@ -37,13 +37,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Manuel Urio"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = SAN_Manuel_Urio_char

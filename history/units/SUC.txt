@@ -1,4 +1,4 @@
-﻿### Suchomis OOB ###
+### Suchomis OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

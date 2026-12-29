@@ -1,0 +1,18 @@
+characters = {
+    CHX_Simon_Valibor_char = {
+        name = CHX_Simon_Valibor_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = CHX_Simon_Valibor_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

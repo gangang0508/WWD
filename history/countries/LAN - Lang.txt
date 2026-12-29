@@ -1,4 +1,4 @@
-﻿capital = 216
+capital = 216
 
 set_popularities={
 		democratic = 3
@@ -14,13 +14,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Prauang Luabang"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = LAN_Prauang_Luabang_char

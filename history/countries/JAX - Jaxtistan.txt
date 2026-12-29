@@ -1,4 +1,4 @@
-﻿capital = 407
+capital = 407
 
 add_ideas = {
 	#herbivorous
@@ -21,13 +21,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Jaxti Kazakhlamba"
-	desc = ""
-	picture = "Portrait_Jaxtistan_Jaxti_Kazakhlamba.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = JAX_Jaxti_Kazakhlamba_char

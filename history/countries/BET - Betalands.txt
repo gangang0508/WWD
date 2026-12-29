@@ -1,4 +1,4 @@
-﻿capital = 106
+capital = 106
 
 set_convoys = 100
 
@@ -35,13 +35,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Jo Hannes"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = BET_Jo_Hannes_char

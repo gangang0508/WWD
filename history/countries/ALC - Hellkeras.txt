@@ -1,4 +1,4 @@
-﻿capital = 350
+capital = 350
 
 set_convoys = 25
 
@@ -31,13 +31,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Thomas Kering"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = ALC_Thomas_Kering_char

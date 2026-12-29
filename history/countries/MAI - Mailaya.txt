@@ -1,4 +1,4 @@
-﻿capital = 207
+capital = 207
 
 set_convoys = 55
 
@@ -22,13 +22,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Bapa Perpadon"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = MAI_Bapa_Perpadon_char

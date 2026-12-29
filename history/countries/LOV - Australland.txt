@@ -1,4 +1,4 @@
-﻿capital = 14
+capital = 14
 set_convoys = 64
 
 add_ideas = {
@@ -29,13 +29,4 @@ set_technology = {
 	fuel_silos = 1
 	fuel_refining = 1
 }
-create_country_leader = {
-	name = "Winston Loven"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = LOV_Winston_Loven_char

@@ -1,0 +1,18 @@
+characters = {
+    AZD_Hakam_Azhdar_char = {
+        name = AZD_Hakam_Azhdar_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = AZD_Hakam_Azhdar_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

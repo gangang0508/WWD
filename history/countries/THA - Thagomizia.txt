@@ -1,4 +1,4 @@
-﻿capital = 321
+capital = 321
 
 set_convoys = 100
 add_ideas = {
@@ -47,13 +47,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "John Steganza"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = THA_John_Steganza_char

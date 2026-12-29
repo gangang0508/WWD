@@ -1,0 +1,18 @@
+characters = {
+    SIB_Saur_Alias_IV_char = {
+        name = SIB_Saur_Alias_IV_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/SIB/Portrait_Siberya_Saur_Alias_IV.dds"
+            }
+        }
+        country_leader = {
+            desc = SIB_Saur_Alias_IV_char_desc
+            traits = {
+                #
+            }
+            ideology = despotism
+            expire = "1.1.1.1"
+        }
+    }
+}

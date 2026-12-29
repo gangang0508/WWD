@@ -1,0 +1,18 @@
+characters = {
+    XIC_Fu_Xi_char = {
+        name = XIC_Fu_Xi_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/GND/Portrait_Sinosauria_Jiu_Zhu.dds"
+            }
+        }
+        country_leader = {
+            desc = XIC_Fu_Xi_char_desc
+            traits = {
+                nationalist_symbol
+            }
+            ideology = rexism
+            expire = "1.1.1.1"
+        }
+    }
+}

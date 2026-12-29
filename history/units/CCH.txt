@@ -1,4 +1,4 @@
-﻿### Carcharia OOB ###
+### Carcharia OOB ###
 focus = {
 	current = WWD_unfinish_content
 	progress = 0

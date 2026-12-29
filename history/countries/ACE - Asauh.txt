@@ -1,4 +1,4 @@
-﻿capital = 196
+capital = 196
 
 set_convoys = 50
 
@@ -27,13 +27,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Kutharaj Markam"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = ACE_Kutharaj_Markam_char

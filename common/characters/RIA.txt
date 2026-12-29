@@ -1,0 +1,18 @@
+characters = {
+    RIA_Josef_Riabinina_char = {
+        name = RIA_Josef_Riabinina_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/RIA/Portrait_Riabinina_Josef_Riabinin.dds"
+            }
+        }
+        country_leader = {
+            desc = RIA_Josef_Riabinina_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

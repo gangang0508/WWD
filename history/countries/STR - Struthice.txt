@@ -1,4 +1,4 @@
-﻿capital = 477
+capital = 477
 
 set_convoys = 235
 
@@ -53,13 +53,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Ankyle de Armor"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = STR_Ankyle_de_Armor_char

@@ -1,0 +1,18 @@
+characters = {
+    KNT_Edwin_von_Kentig_char = {
+        name = KNT_Edwin_von_Kentig_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = KNT_Edwin_von_Kentig_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

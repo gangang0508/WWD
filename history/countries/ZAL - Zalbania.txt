@@ -1,4 +1,4 @@
-﻿capital = 134
+capital = 134
 
 set_convoys = 24
 
@@ -17,13 +17,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "King Zal"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = ZAL_King_Zal_char

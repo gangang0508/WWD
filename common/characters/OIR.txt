@@ -1,0 +1,18 @@
+characters = {
+    OIR_Oisin_Kalmyki_char = {
+        name = OIR_Oisin_Kalmyki_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/OIR/Portrait_Oirapt_Oisin_Kalmyki.dds"
+            }
+        }
+        country_leader = {
+            desc = OIR_Oisin_Kalmyki_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

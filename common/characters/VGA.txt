@@ -1,0 +1,18 @@
+characters = {
+    VGA_Vladimir_Titanov_char = {
+        name = VGA_Vladimir_Titanov_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/VGA/Portrait_Volgatite_Vladimir_Titanov.dds"
+            }
+        }
+        country_leader = {
+            desc = VGA_Vladimir_Titanov_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

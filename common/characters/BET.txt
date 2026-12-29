@@ -1,0 +1,18 @@
+characters = {
+    BET_Jo_Hannes_char = {
+        name = BET_Jo_Hannes_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = BET_Jo_Hannes_char_desc
+            traits = {
+                #
+            }
+            ideology = liberalism
+            expire = "1.1.1.1"
+        }
+    }
+}

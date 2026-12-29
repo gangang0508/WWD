@@ -1,4 +1,4 @@
-﻿capital = 389
+capital = 389
 
 set_convoys = 35
 
@@ -53,13 +53,4 @@ set_technology = {
 	fuel_silos = 1
 	fuel_refining = 1
 }
-create_country_leader = {
-	name = "Khvlik'i Don"
-	desc = ""
-	picture = "Portrait_Don_Khvliki_Don.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = DON_Khvlik_i_Don_char

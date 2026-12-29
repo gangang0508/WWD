@@ -1,0 +1,18 @@
+characters = {
+    TYL_Tyl_Sinhal_char = {
+        name = TYL_Tyl_Sinhal_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = TYL_Tyl_Sinhal_char_desc
+            traits = {
+                #
+            }
+            ideology = liberalism
+            expire = "1.1.1.1"
+        }
+    }
+}

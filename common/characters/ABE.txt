@@ -1,0 +1,18 @@
+characters = {
+    ABE_Cuoro_Grosso_char = {
+        name = ABE_Cuoro_Grosso_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/ABE/Portrait_Abelisaurida_Cuoro_Grosso.dds"
+            }
+        }
+        country_leader = {
+            desc = ABE_Cuoro_Grosso_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

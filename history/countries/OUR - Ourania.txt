@@ -1,4 +1,4 @@
-﻿capital = 707
+capital = 707
 
 oob = "OUR"
 
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "King Jeji I"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = OUR_King_Jeji_I_char

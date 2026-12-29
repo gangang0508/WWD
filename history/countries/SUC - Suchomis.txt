@@ -1,4 +1,4 @@
-﻿capital = 695
+capital = 695
 
 oob = "SUC"
 
@@ -28,13 +28,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Suchimi Tanyiri"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = SUC_Suchimi_Tanyiri_char

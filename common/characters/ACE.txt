@@ -1,0 +1,18 @@
+characters = {
+    ACE_Kutharaj_Markam_char = {
+        name = ACE_Kutharaj_Markam_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = ACE_Kutharaj_Markam_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

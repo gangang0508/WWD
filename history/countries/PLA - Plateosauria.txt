@@ -1,4 +1,4 @@
-﻿capital = 355
+capital = 355
 
 set_convoys = 80
 
@@ -14,13 +14,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Henreks Helsing"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = conservatism
-	traits = {
-		#
-	}
-}
+recruit_character = PLA_Henreks_Helsing_char

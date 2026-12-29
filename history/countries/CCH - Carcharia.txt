@@ -1,4 +1,4 @@
-﻿capital = 522
+capital = 522
 
 oob = "CCH"
 
@@ -27,13 +27,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Alminsha Saharicus"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = CCH_Alminsha_Saharicus_char

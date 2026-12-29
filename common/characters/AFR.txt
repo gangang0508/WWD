@@ -1,0 +1,18 @@
+characters = {
+    AFR_Siad_Abaka_char = {
+        name = AFR_Siad_Abaka_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = AFR_Siad_Abaka_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

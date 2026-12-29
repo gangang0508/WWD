@@ -1,4 +1,4 @@
-﻿capital = 432
+capital = 432
 
 set_convoys = 8
 set_stability = .75
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = yes
 }
 
-create_country_leader = {
-	name = "Simon Nijgala"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = liberalism
-	traits = {
-		#
-	}
-}
+recruit_character = NIE_Simon_Nijgala_char

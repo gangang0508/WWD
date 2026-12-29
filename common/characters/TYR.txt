@@ -1,0 +1,18 @@
+characters = {
+    TYR_Tyler_Byde_char = {
+        name = TYR_Tyler_Byde_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/TYR/Portrait_Tyrannia_Tyler_Byde.dds"
+            }
+        }
+        country_leader = {
+            desc = TYR_Tyler_Byde_char_desc
+            traits = {
+                #
+            }
+            ideology = marxism
+            expire = "1.1.1.1"
+        }
+    }
+}

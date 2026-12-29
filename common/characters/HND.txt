@@ -1,0 +1,18 @@
+characters = {
+    HND_Lord_Surrey_char = {
+        name = HND_Lord_Surrey_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = HND_Lord_Surrey_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

@@ -1,0 +1,18 @@
+characters = {
+    AGN_Saur_de_Huincul_char = {
+        name = AGN_Saur_de_Huincul_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = AGN_Saur_de_Huincul_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

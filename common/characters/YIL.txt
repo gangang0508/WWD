@@ -1,0 +1,18 @@
+characters = {
+    YIL_Yidai_Yiren_char = {
+        name = YIL_Yidai_Yiren_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = YIL_Yidai_Yiren_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

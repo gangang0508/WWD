@@ -1,4 +1,4 @@
-﻿capital = 405
+capital = 405
 
 set_convoys = 115
 
@@ -51,13 +51,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Tyler Byde"
-	desc = ""
-	picture = "Portrait_Tyrannia_Tyler_Byde.dds"
-	expire = "1965.1.1"
-	ideology = marxism
-	traits = {
-		#
-	}
-}
+recruit_character = TYR_Tyler_Byde_char

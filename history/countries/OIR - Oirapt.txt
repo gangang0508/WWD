@@ -1,4 +1,4 @@
-﻿capital = 276
+capital = 276
 
 set_convoys = 32
 
@@ -31,13 +31,4 @@ set_autonomy = {
 create_faction = Oirapdyn_Kholboo
 add_to_faction = DOR
 
-create_country_leader = {
-	name = "Oisin Kalmyki"
-	desc = "POLITICS_KING_ZOG_DESC"
-	picture = "Portrait_Oirapt_Oisin_Kalmyki.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = OIR_Oisin_Kalmyki_char

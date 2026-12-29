@@ -1,4 +1,4 @@
-﻿capital = 511
+capital = 511
 
 add_ideas = {
 	#herbivorous
@@ -23,13 +23,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Chialinga Kuani"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = CHN_Chialinga_Kuani_char

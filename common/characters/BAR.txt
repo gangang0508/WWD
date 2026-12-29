@@ -1,0 +1,18 @@
+characters = {
+    BAR_Bart_Ryanoniks_char = {
+        name = BAR_Bart_Ryanoniks_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/BAR/Portrait_Bartannia_Bart_Ryanoniks.dds"
+            }
+        }
+        country_leader = {
+            desc = BAR_Bart_Ryanoniks_char_desc
+            traits = {
+                #
+            }
+            ideology = conservatism
+            expire = "1.1.1.1"
+        }
+    }
+}

@@ -1,4 +1,4 @@
-﻿capital = 38
+capital = 38
 
 set_convoys = 200
 
@@ -6,10 +6,10 @@ oob = "HER"
 
 set_fuel_ratio = 0.8
 
-add_ideas = {
-	#herbivorous
-	true_equality
-}
+# add_ideas = {
+# 	#herbivorous
+# 	#true_equality
+# }
 
 # Starting tech
 set_technology = {
@@ -60,13 +60,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Wilhelm IV"
-	desc = ""
-	picture = "Portrait_Herbman_Wilhelm_IV.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		nationalist_symbol
-	}
-}
+recruit_character = HER_Wilhelm_IV_char

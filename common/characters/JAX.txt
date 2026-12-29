@@ -1,0 +1,18 @@
+characters = {
+    JAX_Jaxti_Kazakhlamba_char = {
+        name = JAX_Jaxti_Kazakhlamba_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/JAX/Portrait_Jaxtistan_Jaxti_Kazakhlamba.dds"
+            }
+        }
+        country_leader = {
+            desc = JAX_Jaxti_Kazakhlamba_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

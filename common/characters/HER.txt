@@ -1,0 +1,18 @@
+characters = {
+    HER_Wilhelm_IV_char = {
+        name = HER_Wilhelm_IV_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/HER/Portrait_Herbman_Wilhelm_IV.dds"
+            }
+        }
+        country_leader = {
+            desc = HER_Wilhelm_IV_char_desc
+            traits = {
+                nationalist_symbol
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+}

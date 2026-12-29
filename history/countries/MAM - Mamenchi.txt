@@ -1,4 +1,4 @@
-﻿capital = 229
+capital = 229
 
 set_convoys = 30
 
@@ -31,13 +31,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Ma Men Xi"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = rexism
-	traits = {
-		#
-	}
-}
+recruit_character = MAM_Ma_Men_Xi_char

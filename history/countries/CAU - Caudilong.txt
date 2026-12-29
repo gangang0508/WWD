@@ -1,4 +1,4 @@
-﻿capital = 41
+capital = 41
 
 set_convoys = 40
 
@@ -32,13 +32,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Wang Cau Di"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = CAU_Wang_Cau_Di_char

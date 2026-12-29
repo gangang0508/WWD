@@ -1,4 +1,4 @@
-﻿capital = 589
+capital = 589
 
 set_convoys = 16
 
@@ -29,13 +29,4 @@ set_technology = {
 	fuel_silos = 1
 	fuel_refining = 1
 }
-create_country_leader = {
-	name = "Edwin von Kentig"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = KNT_Edwin_von_Kentig_char

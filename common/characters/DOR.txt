@@ -1,0 +1,35 @@
+characters = {
+    DOR_Khan_Tsenkher_char = {
+        name = DOR_Khan_Tsenkher_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/DOR/Portrait_Dorongovi_Khan_Tsenkher.dds"
+            }
+        }
+        country_leader = {
+            desc = DOR_Khan_Tsenkher_char_desc
+            traits = {
+                #
+            }
+            ideology = centrism
+            expire = "1.1.1.1"
+        }
+    }
+
+    DOR_Temi_Dorongova_char = {
+        name = DOR_Temi_Dorongova_char
+        portraits = {
+            civilian = {
+                large = "gfx/leaders/leader_unknown.dds"
+            }
+        }
+        country_leader = {
+            desc = DOR_Temi_Dorongova_char_desc
+            traits = {
+                #
+            }
+            ideology = rexism
+            expire = "1.1.1.1"
+        }
+    }
+}

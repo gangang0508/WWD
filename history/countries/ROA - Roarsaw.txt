@@ -1,4 +1,4 @@
-﻿capital = 50
+capital = 50
 
 set_convoys = 65
 
@@ -37,13 +37,4 @@ set_politics = {
 	election_frequency = 48
 	elections_allowed = no
 }
-create_country_leader = {
-	name = "Król Wawelski"
-	desc = "POLITICS_KROL_WAWELSKI_DESC"
-	picture = "Portrait_Roarsaw_Krol_Wawelski.dds"
-	expire = "1965.1.1"
-	ideology = despotism
-	traits = {
-		#
-	}
-}
+recruit_character = ROA_Krol_Wawelski_char

@@ -1,4 +1,4 @@
-﻿capital = 383
+capital = 383
 
 set_convoys = 10
 
@@ -42,13 +42,4 @@ set_technology = {
 	fuel_silos = 1
 	fuel_refining = 1
 }
-create_country_leader = {
-	name = "Godefroiye Olortita"
-	desc = ""
-	picture = "Portrait_Olorotita_Pascolo_Olorotita.dds"
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = OLO_Godefroiye_Olortita_char

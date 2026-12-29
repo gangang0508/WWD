@@ -1,4 +1,4 @@
-﻿capital = 285
+capital = 285
 
 add_ideas = {
 	# carnivorous
@@ -28,13 +28,4 @@ set_politics = {
 	elections_allowed = no
 }
 
-create_country_leader = {
-	name = "Simón Valibor"
-	desc = ""
-	picture = ""
-	expire = "1965.1.1"
-	ideology = centrism
-	traits = {
-		#
-	}
-}
+recruit_character = CHX_Simon_Valibor_char
